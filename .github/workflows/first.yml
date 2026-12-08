@@ -5,9 +5,9 @@ jobs:
     runs_on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         with:
-          node-version: 
+          node-version: 24
           cache: npm
 
       - name: install dependencies
