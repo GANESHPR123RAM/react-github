@@ -1,0 +1,16 @@
+name: "first workflow"
+on: push
+jobs:
+  first_job:
+    runs_on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+        with:
+          node-version: 
+          cache: npm
+
+      - name: install dependencies
+        run: npm ci
+      - name: make react build
+        run: npm run build
